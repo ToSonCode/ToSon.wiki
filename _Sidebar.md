@@ -1,4 +1,4 @@
-[Home](https://github.com/ToSonCode/ToSon/wiki)
+## [Home](https://github.com/ToSonCode/ToSon/wiki)
 
 how it works
 
