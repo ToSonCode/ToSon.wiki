@@ -1,4 +1,5 @@
-[Home](https://w.c)
+[Home](https://github.com/ToSonCode/ToSon/wiki)
+
 how it works
 
 
